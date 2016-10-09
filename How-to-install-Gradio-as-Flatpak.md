@@ -18,4 +18,4 @@ Add the gradio repository.
 
 **Step 4:**
 Install gradio itself:
-`flatpak install haeckerfelix-repo de.haecker-felix.gradio`
+`flatpak install haeckerfelix-repo de.haeckerfelix.gradio`
