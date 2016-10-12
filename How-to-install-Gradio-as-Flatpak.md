@@ -1,5 +1,5 @@
 **Step 1:**
-Make sure you have flatpak installed. 
+Make sure you have flatpak installed (with the latest Runtime). 
 More information: http://flatpak.org/getting.html
 
 ***
