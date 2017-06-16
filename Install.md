@@ -21,3 +21,7 @@ Gradio is available in the official repository.
 ### Arch Linux
 Gradio is available in the AUR.
 * ``sudo yaourt install gradio``
+### Solus
+Gradio is available in the official solus repository.
+* ``sudo eopkg install gradio``
+
