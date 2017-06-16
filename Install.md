@@ -25,3 +25,10 @@ Gradio is available in the AUR.
 Gradio is available in the official solus repository.
 * ``sudo eopkg install gradio``
 
+## Install the latest development version of Gradio
+* ``git clone https://github.com/haecker-felix/gradio.git``
+* ``cd gradio``
+* ``meson build .``
+* ``cd build``
+* ``ninja``
+* ``sudo ninja install``
