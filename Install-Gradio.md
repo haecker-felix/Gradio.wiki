@@ -1,5 +1,3 @@
-# Install Gradio
-
 ## Version overview
 * Stable version: 5.0
 * Development version: 5.9
