@@ -16,8 +16,8 @@ ___
 Make sure you have snapd installed. [Get more information](https://snapcraft.io/docs/core/install)
 ### Terminal: 
 * ``sudo snap install gradio``
-* ``sudo snap install gnome-3-24`` 
-* ``sudo snap connect gradio:gnome-3-24-platform gnome-3-24:gnome-3-24-platform``
+* ``sudo snap install gnome-3-26-1604`` 
+* ``sudo snap connect gradio:gnome-3-26-1604 gnome-3-26-1604``
 ___
 ## elementary AppCenter
 ![appcenter_logo](https://elementary.io/images/icons/apps/128/system-software-install.svg)
