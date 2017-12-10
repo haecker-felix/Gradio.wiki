@@ -1,5 +1,3 @@
-# Build Instructions
-
 **Note:** If you want to try the latest features, you can use the nightly flatpak repo. [More information](https://github.com/haecker-felix/gradio/wiki/Install-Gradio#nightly-repository-flatpak)
 
 ### Make sure you have all dependencies installed:
