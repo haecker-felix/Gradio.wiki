@@ -5,7 +5,7 @@ _This page contains only officially supported packages. Officially supported pac
 ![flatpak_logo](http://flatpak.org/img/logo.svg)
 
 Make sure you have Flatpak installed. [Get more information](http://flatpak.org/getting.html)
-### Graphical (requires Flatpak supported OS):
+### Graphical (requires supported OS):
 * [Click here to install Gradio](https://flathub.org/repo/appstream/de.haeckerfelix.gradio.flatpakref)
 ### Terminal: 
 * ``flatpak install --from https://flathub.org/repo/appstream/de.haeckerfelix.gradio.flatpakref``
