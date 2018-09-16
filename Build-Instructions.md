@@ -11,7 +11,7 @@
 
 ### Get the latest source code:
 - `git clone https://github.com/haecker-felix/gradio.git`
-- `cd gradior`
+- `cd gradio`
 
 ### Build and install:
 - `meson build .`
